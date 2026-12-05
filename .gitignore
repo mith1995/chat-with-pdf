@@ -1,0 +1,24 @@
+# ===== Backend (Django) =====
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+db.sqlite3
+media/
+staticfiles/
+faiss_indexes/
+
+
+# ===== Frontend (React) =====
+node_modules/
+dist/
+build/
+
+# ===== Common =====
+.env
+.env.*
+!.env.example
+*.log
+.vscode/
+.DS_Store
